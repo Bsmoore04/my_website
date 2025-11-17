@@ -6,17 +6,29 @@ const projects = [
     tech: ["React", "Vite", "CSS"],
   },
   {
-    title: "Campus Event Finder",
+    title: "OpenPlay (In Progress)",
     description:
-      "Web app that aggregates campus events with filters and calendar integration.",
-    tech: ["JavaScript", "Express", "MongoDB", "REST"],
+      "Web app that allows students to view campus sport facility availability in real time.",
+    tech: ["Node.js", "React", "MongoDB"],
   },
   {
-    title: "Algorithm Practice Suite",
+    title: "KeyStroke Authenticator",
     description:
-      "Collection of data structure and algorithm exercises with test harnesses.",
-    tech: ["Python", "PyTest"],
+      "Behavioral biometric authentication system leveraging keystroke dynamics to identify users based on typing patterns using machine learning model Scikit-learn.",
+    tech: ["Python", "Scikit-learn", "Pandas", "NumPy"],
   },
+  {
+    title: "Multithreaded Image Proceessing Pipeline",
+    description:
+      "A multithreaded image processing pipeline that resizes images in parallel, improving performance and efficiency.",
+    tech: ["C", "Pthreads"],
+  },
+  {
+    title: "8-bit Instruction CPU",
+    description:
+      "a custom 8-bit CPU with support for instruction execution, control flow, and arithmetic/logic operations, implemented in Logisim Circuit, and a simple assembly language to program it.",
+    tech: ["Logisim", "Assembly Language"],
+  }
 ];
 
 function Projects() {

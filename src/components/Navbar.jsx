@@ -1,23 +1,17 @@
-import { Link, NavLink } from "react-router-dom";
-
 function Navbar() {
   return (
     <header className="navbar">
-      <Link to="/" className="nav-brand">
-        Brendan McMahon
-      </Link>
+      <div className="nav-brand">Brendan Moore</div>
       <nav>
         <ul>
           <li>
-            <NavLink to="/" end>
-              About
-            </NavLink>
+            <a href="#about">About</a>
           </li>
           <li>
-            <NavLink to="/projects">Projects</NavLink>
+            <a href="#projects">Projects</a>
           </li>
           <li>
-            <NavLink to="/skills">Skills</NavLink>
+            <a href="#skills">Skills</a>
           </li>
         </ul>
       </nav>

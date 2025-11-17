@@ -6,13 +6,13 @@ function Home() {
       <div className="hero-layout">
         <div className="hero-copy">
           <p className="eyebrow">Hello, I&apos;m Brendan</p>
-          <h1>Computer Science student focused in Cybersecurity.</h1>
-          <p className="lede">I&apos;m a junior at Loyola University Maryland.</p>
+          <h1>Computer Science Student</h1>
+          <p className="lede">at Loyola University Maryland</p>
           <div className="hero-actions">
             <Link className="button primary" to="/projects">
               View projects
             </Link>
-            <Link className="button ghost" to="/skills">
+            <Link className="button primary" to="/skills">
               See skills
             </Link>
           </div>
@@ -20,7 +20,7 @@ function Home() {
         <div className="hero-portrait">
           <img
             src="/images/Senior Photo.jpg"
-            alt="Brendan Moore senior photo"
+            alt="Brendan Moore Headshot"
             className="hero-photo"
           />
         </div>

@@ -2,9 +2,9 @@ function About() {
   return (
     <section id="about" className="section">
       <p className="eyebrow">About Me</p>
-      <h3>I am a junior at Loyola University Maryland, majoring in Computer Science and minoring in Forensic Science</h3>
       <p className="lede">
-        
+        I’m a junior at Loyola University Maryland, majoring in Computer Science and minoring in
+        Forensic Science. 
       </p>
 
       <div className="card-grid" style={{ marginTop: "1.5rem" }}>
@@ -28,6 +28,23 @@ function About() {
             Outside of classes and coding, I am a big soccer fan, and I enjoy playing and watching the sport. 
             I play intramural soccer at Loyola, and I am a supporter of Real Madrid.
           </p>
+        </article>
+        <article className="card">
+          <h3>Contact Me</h3>
+          <ul className="contact-list">
+            <li>
+              <span className="contact-label">Email</span>
+              <a className="contact-link" href="mailto:Brendansmoore04@gmail.com">
+                Brendansmoore04@gmail.com
+              </a>
+            </li>
+            <li>
+              <span className="contact-label">LinkedIn</span>
+              <a className="contact-link" href="https://www.linkedin.com/in/brendansmoore" target="_blank" rel="noreferrer">
+                linkedin.com/in/brendansmoore
+              </a>
+            </li>
+          </ul>
         </article>
       </div>
     </section>

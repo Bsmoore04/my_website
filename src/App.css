@@ -206,6 +206,33 @@ h3 {
   font-size: 0.9rem;
 }
 
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #cbd5e1;
+}
+
+.contact-link {
+  color: #93c5fd;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  color: #bfdbfe;
+  text-decoration: underline;
+}
+
 .skill-grid {
   list-style: none;
   display: grid;

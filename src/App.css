@@ -70,6 +70,27 @@ main {
   padding-top: 3.5rem;
 }
 
+.hero-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero-portrait {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-photo {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(147, 197, 253, 0.7);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.18em;

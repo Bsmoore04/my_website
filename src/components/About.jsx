@@ -23,6 +23,12 @@ function About() {
           </p>
         </article>
         <article className="card">
+          <h3>Currently Pursuing</h3>
+          <p>
+            I am currently pursuing an internship for the summer of 2026, and I am also looking for research opportunities in the field of cybersecurity.
+          </p>
+        </article>
+        <article className="card">
           <h3>Outside of Tech</h3>
           <p>
             Outside of classes and coding, I am a big soccer fan, and I enjoy playing and watching the sport. 
@@ -46,6 +52,14 @@ function About() {
             </li>
           </ul>
         </article>
+        <a
+          className="card resume-card"
+          href="src/assets/Resume Winter 25.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <h3>View Resume</h3>
+        </a>
       </div>
     </section>
   );

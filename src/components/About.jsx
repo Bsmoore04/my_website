@@ -54,7 +54,7 @@ function About() {
         </article>
         <a
           className="card resume-card"
-          href="src/assets/Resume Winter 25.pdf"
+          href="../public/Resume Winter 25.pdf"
           target="_blank"
           rel="noopener noreferrer"
         >

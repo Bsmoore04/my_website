@@ -17,9 +17,9 @@ function About() {
           </p>
         </article>
         <article className="card">
-          <h3>Current Interests</h3>
+          <h3>Cybersecurity Club</h3>
           <p>
-            I am currently interested in pursuing a career in cybersecurity, and I have been learning about it through taking online courses such as TryHackMe and CISCO Networking Academy.
+            I am a member of the Cybersecurity Club at Loyola, where I have had the opportunity to learn about various cybersecurity topics and participate in Capture The Flag (CTF) and Hackathon competitions.
           </p>
         </article>
         <article className="card">

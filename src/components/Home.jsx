@@ -19,7 +19,7 @@ function Home() {
         </div>
         <div className="hero-portrait">
           <img
-            src="../public/Senior Photo.jpg"
+            src="/Senior Photo.jpg"
             alt="Brendan Moore Headshot"
             className="hero-photo"
           />

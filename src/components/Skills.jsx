@@ -1,40 +1,19 @@
-const skillGroups = [
+﻿const skillGroups = [
   {
-    title: "Programming",
-    items: [
-      "Python",
-      "C",
-      "Java",
-      "Bash",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Assembly Language",
-      "SQL",
-    ],
+    title: "Security & Systems",
+    items: ["Splunk Enterprise", "Suricata", "Wireshark", "Nmap", "Metasploit", "Linux", "Windows", "Windows Server", "Active Directory"],
   },
   {
-    title: "Tools & Environments",
-    items: [
-      "Git",
-      "GitHub",
-      "MobaXTerm",
-      "PowerShell",
-      "JetBrains Suite (PyCharm, IntelliJ, CLion)",
-      "VS Code",
-    ],
+    title: "Cloud & Tools",
+    items: ["Microsoft Azure", "VMware Workstation", "Git", "GitHub"],
   },
   {
-    title: "Cybersecurity Tools",
-    items: ["Wireshark", "Nmap", "Burp Suite", "Metasploit", "Splunk"],
+    title: "Programming & Scripting",
+    items: ["Bash", "PowerShell", "Python", "C", "Java", "Assembly"],
   },
   {
-    title: "Systems & OS",
-    items: [
-      "Windows (10, 11)",
-      "Windows Server (Active Directory)",
-      "Linux (Ubuntu, Kali)",
-    ],
+    title: "Web & Databases",
+    items: ["SQL", "MongoDB", "Node.js", "React", "HTML", "CSS"],
   },
 ];
 
@@ -42,17 +21,13 @@ function Skills() {
   return (
     <section id="skills" className="section">
       <p className="eyebrow">Skills</p>
-      <h2>What I work with</h2>
+      <h1>What I work with</h1>
       <div className="card-grid">
         {skillGroups.map((group) => (
           <article key={group.title} className="card">
-            <h3>{group.title}</h3>
+            <h2>{group.title}</h2>
             <ul className="skill-grid">
-              {group.items.map((item) => (
-                <li key={item} className="pill">
-                  {item}
-                </li>
-              ))}
+              {group.items.map((item) => <li key={item} className="pill">{item}</li>)}
             </ul>
           </article>
         ))}

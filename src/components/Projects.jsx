@@ -1,54 +1,63 @@
-const projects = [
+﻿const projects = [
   {
-    title: "Personal Portfolio",
+    title: "Cloud Honeypot",
     description:
-      "Responsive React site to showcase my background, projects, and skills.",
-    tech: ["React", "Vite", "CSS"],
+      "Deployed an Ubuntu honeypot on Microsoft Azure using T-Pot to expose vulnerable services and capture attack activity while maintaining secure administrative access.",
+    highlights: [
+      "Analyzed attack logs stored in Elasticsearch through Kibana.",
+      "Used geographic visualizations to explore where attacks originated.",
+    ],
+    tech: ["Azure", "Ubuntu", "T-Pot", "Elasticsearch", "Kibana"],
   },
   {
-    title: "OpenPlay (In Progress)",
+    title: "Home SOC Lab & Threat Detection",
     description:
-      "Web app that allows students to view campus sport facility availability in real time.",
-    tech: ["Node.js", "React", "MongoDB"],
+      "Built a virtualized security operations center using Splunk Enterprise to collect and analyze Linux authentication and network security logs.",
+    highlights: [
+      "Simulated SSH authentication attacks and network scans, then developed SPL queries and detection alerts to identify suspicious activity.",
+      "Created security dashboards to visualize potential threats and investigated events using logs.",
+    ],
+    tech: ["Splunk Enterprise", "Suricata", "Linux", "VMware"],
   },
   {
-    title: "KeyStroke Authenticator",
+    title: "Vulnerability Home Lab",
     description:
-      "Behavioral biometric authentication system leveraging keystroke dynamics to identify users based on typing patterns using machine learning model Scikit-learn.",
-    tech: ["Python", "Scikit-learn", "Pandas", "NumPy"],
+      "Maintain Kali Linux and Metasploitable virtual machines in VMware Workstation to practice security tools and techniques in a controlled lab environment.",
+    highlights: [
+      "Configured VM networking and enumerated ports and services with Nmap.",
+      "Exploited vulnerabilities on Metasploitable using Metasploit Framework.",
+    ],
+    tech: ["Nmap", "Metasploit", "Kali Linux", "Metasploitable", "VMware Workstation"],
   },
   {
-    title: "Multithreaded Image Proceessing Pipeline",
+    title: "Keystroke Authenticator",
     description:
-      "A multithreaded image processing pipeline that resizes images in parallel, improving performance and efficiency.",
-    tech: ["C", "Pthreads"],
+      "Built a keystroke-based biometric authentication system with a teammate using scikit-learn for a hackathon project.",
+    highlights: [
+      "Collected typing data with Pynput and engineered features using Pandas and NumPy.",
+    ],
+    tech: ["Python", "scikit-learn", "Pynput", "Pandas", "NumPy"],
   },
-  {
-    title: "8-bit Instruction CPU",
-    description:
-      "a custom 8-bit CPU with support for instruction execution, control flow, and arithmetic/logic operations, implemented in Logisim Circuit, and a simple assembly language to program it.",
-    tech: ["Logisim", "Assembly Language"],
-  }
 ];
 
 function Projects() {
   return (
     <section id="projects" className="section">
       <p className="eyebrow">Projects</p>
-      <h2>Recent work</h2>
+      <h1>Security labs & projects</h1>
+      <p className="lede">Hands-on work in threat detection, vulnerability assessment, and biometric authentication.</p>
       <div className="card-grid">
         {projects.map((project) => (
-          <article key={project.title} className="card">
-            <header>
-              <h3>{project.title}</h3>
-            </header>
-            <p>{project.description}</p>
-            <div className="tag-row">
-              {project.tech.map((tag) => (
-                <span className="pill small" key={tag}>
-                  {tag}
-                </span>
-              ))}
+          <article key={project.title} className="card project-entry">
+            <h2>{project.title}</h2>
+            <div>
+              <p>{project.description}</p>
+              <ul className="experience-list">
+                {project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
+              </ul>
+              <div className="tag-row">
+                {project.tech.map((tag) => <span className="pill small" key={tag}>{tag}</span>)}
+              </div>
             </div>
           </article>
         ))}
